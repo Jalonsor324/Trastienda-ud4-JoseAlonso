@@ -10,3 +10,38 @@ body {
 header {
     background-color: beige;
 }
+
+nav a[aria-current="page"] {
+    font-weight: bold;
+    color: darkblue;
+}
+
+nav a:not([aria-current="page"]) {
+    color: gray;
+}
+
+nav a:not([aria-current="page"]):hover {
+    color: red;
+}
+
+nav a:not([aria-current="page"]):focus-visible {
+    outline: 2px solid red;
+}
+
+h2 + .card {
+    border: 1px solid black;
+    padding: 1em;
+    margin: 1em 0;
+}
+
+.badge:empty {
+    display: none;
+}
+
+article:has(.badge:not(:empty)) {
+    border: 2px solid red;
+}   
+
+button[aria-label] {
+    background-color: yellow;
+}
