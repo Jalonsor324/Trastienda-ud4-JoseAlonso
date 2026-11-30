@@ -1,75 +1,88 @@
 :root {
-    --color-primary-50: #CBE1FB;
-    --color-primary-100: #98C3F8;
-    --color-primary-200: #64A5F4;
-    --color-primary-300: #3186F0;
-    --color-primary-400: #106ADA;
-    --color-primary-500: #0C51A6;
-    --color-primary-600: #0A438A;
-    --color-primary-700: #08366F;
-    --color-primary-800: #062953;
-    --color-primary-900: #041B37;
+  /*variables de color*/
+  --color-primary-50: #cbe1fb;
+  --color-primary-100: #98c3f8;
+  --color-primary-200: #64a5f4;
+  --color-primary-300: #3186f0;
+  --color-primary-400: #106ada;
+  --color-primary-500: #0c51a6;
+  --color-primary-600: #0a438a;
+  --color-primary-700: #08366f;
+  --color-primary-800: #062953;
+  --color-primary-900: #041b37;
 
-    --color-neutral-50: #F6F7F8;
-    --color-neutral-100: #EDEFF1;
-    --color-neutral-200: #E4E7EA;
-    --color-neutral-300: #DBDEE3;
-    --color-neutral-400: #D2D6DC;
-    --color-neutral-500: #C9CED5;
-    --color-neutral-600: #A2ABB7;
-    --color-neutral-700: #7B8899;
-    --color-neutral-800: #5B6574;
-    --color-neutral-900: #3C444E;
+  --color-neutral-50: #f6f7f8;
+  --color-neutral-100: #edeff1;
+  --color-neutral-200: #e4e7ea;
+  --color-neutral-300: #dbdee3;
+  --color-neutral-400: #d2d6dc;
+  --color-neutral-500: #c9ced5;
+  --color-neutral-600: #a2abb7;
+  --color-neutral-700: #7b8899;
+  --color-neutral-800: #5b6574;
+  --color-neutral-900: #3c444e;
 
-    --bg-page: var(--color-neutral-50);
-    --bg-card: var(--color-neutral-50);
-    --text-main: var(--color-neutral-900);
-    --text-muted: var(--color-neutral-500);
-    --bg-surface: #ffff;
-    --border-subtle: var(--color-neutral-200);
-    --brand: var(--color-primary-500);
-    --brand-hover: var(--color-primary-600);
+  --bg-page: var(--color-neutral-50);
+  --bg-card: var(--color-neutral-50);
+  --text-main: var(--color-neutral-900);
+  --text-muted: var(--color-neutral-500);
+  --bg-surface: #ffff;
+  --border-subtle: var(--color-neutral-200);
+  --brand: var(--color-primary-500);
+  --brand-hover: var(--color-primary-600);
 
-    
   --color-accent-oklch: oklch(0.5018 0.1105 238);
+  /* variables de fuente*/
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --text-xs: 0.75rem; /* Caption (12 px) */
+  --text-sm: 0.875rem; /* Body Small (14 px) */
+  --text-base: 1rem; /* Body (16 px) */
+  --text-lg: 1.125rem; /* H3 (18 px) */
+  --text-xl: 1.25rem; /* H2 (20 px) */
+  --text-2xl: 1.5rem; /* H1 (24 px) */
+  --text-3xl: 1.875rem; /* Display (30 px) */
 }
 a {
-    color: red;
+  color: red;
 }
 
 body {
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color:darkblue;
+  color: darkblue;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--text-main);
+  min-height: 100dvh; 
 }
 
 header {
-    background-color: beige;
+  background-color: beige;
 }
 
-
 nav a:not([aria-current="page"]) {
-    color: gray;
+  color: gray;
 }
 
 nav a:not([aria-current="page"]):hover {
-    color: red;
+  color: red;
 }
 
 nav a:not([aria-current="page"]):focus-visible {
-    outline: 2px solid red;
+  outline: 2px solid red;
 }
 
-
 .badge:empty {
-    display: none;
+  display: none;
 }
 
 article:has(.badge:not(:empty)) {
-    border: 2px solid red;
-}   
+  border: 2px solid red;
+}
 
 button[aria-label] {
-    background-color: yellow;
+  background-color: yellow;
 }
 
 nav {
@@ -97,30 +110,59 @@ nav {
   }
 }
 
-article.card{
-    color:var(--text-main);
-    background-color: var(--bg-card);
-    border: var(--border-subtle);
+article.card {
+  color: var(--text-main);
+  background-color: var(--bg-card);
+  border: var(--border-subtle);
 
-    .card-title{
-        color:var(--color-primary-400);
-    }
+  .card-title {
+    color: var(--color-primary-400);
+  }
 
-    .card-author{
-        color: var(--brand);
-    }
-    
-    .card-price{
-        color: var(--color-primary-200);
-    }
+  .card-author {
+    color: var(--brand);
+  }
 
-    button{
-        color: var(--color-primary-400);
-    }
+  .card-price {
+    color: var(--color-primary-200);
+  }
 
-    button:hover{
-         color: var(--color-primary-100);
-    }
+  button {
+    color: var(--color-primary-400);
+  }
 
+  button:hover {
+    color: var(--color-primary-100);
+  }
+}
 
+h1, h2, h3, .card-title {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: var(--text-2xl);
+  font-family: "jakarta";
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3,
+.card-title {
+  font-size: var(--text-lg);
+}
+
+.card-author, nav a{
+  font-size: var(--text-sm);
+}
+
+.badge .tag {
+  font-size: var(--text-xs);
+}
+
+p {
+  max-width: 65ch;
 }
