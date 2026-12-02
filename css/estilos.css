@@ -43,6 +43,8 @@
   --text-xl: 1.25rem; /* H2 (20 px) */
   --text-2xl: 1.5rem; /* H1 (24 px) */
   --text-3xl: 1.875rem; /* Display (30 px) */
+
+  box-sizing: border-box;
 }
 a {
   color: red;
@@ -55,6 +57,9 @@ body {
   line-height: 1.5;
   color: var(--text-main);
   min-height: 100dvh; 
+  max-width: 393px;
+  margin-inline: auto;
+  padding-inline: 16px;
 }
 
 header {
@@ -165,4 +170,17 @@ h3,
 
 p {
   max-width: 65ch;
+}
+
+.card{
+  background-color: var(--bg-surface);
+  border: 1px var(--color-neutral-300);
+  padding: 1rem;
+  margin-block-end: 1rem;
+
+  button{
+    display: inline-block;
+    padding: 44px;
+    
+  }
 }
